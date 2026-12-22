@@ -9,7 +9,8 @@ jobs:
   test:
     strategy:
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # Intel, because the Apple Silicon runners behind macos-latest were never assigned.
+        os: [ubuntu-latest, windows-latest, macos-15-intel]
         python: ["3.10", "3.13"]
     runs-on: ${{ matrix.os }}
     steps:
