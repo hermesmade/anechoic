@@ -1,0 +1,20 @@
+# Started by hand from the Actions tab: GitHub's macOS runners were never assigned to the push checks.
+name: macos
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        python: ["3.10", "3.13"]
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev,mcp]"
+      - run: ruff check .
+      - run: pytest -q

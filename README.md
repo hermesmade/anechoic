@@ -116,6 +116,7 @@ sound that is too quiet passes if it is already at its peak ceiling, so a tiny c
   is wrong for real material, please open an issue with the file.
 - The Unreal script follows the documented UE 5.7 Python API and has been tested against a stub, not in a
   running editor. The REAPER export has not been opened in REAPER yet. Reports are welcome.
+- Tests run on Linux and Windows. macOS should work but is untested so far.
 - anechoic does not generate neural audio. Bring your own clips.
 
 ## Contributing
