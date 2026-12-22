@@ -1,0 +1,11 @@
+{
+  "name": "anechoic",
+  "owner": { "name": "Jason Reganot" },
+  "plugins": [
+    {
+      "name": "anechoic",
+      "source": "./",
+      "description": "Game audio without the slop: audit, repair and render sound effects as code."
+    }
+  ]
+}

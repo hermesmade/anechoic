@@ -1,0 +1,8 @@
+{
+  "name": "anechoic",
+  "version": "0.1.0",
+  "description": "Game audio without the slop: audit, repair and render sound effects as code.",
+  "author": { "name": "Jason Reganot" },
+  "repository": "https://github.com/hermesmade/anechoic",
+  "license": "MIT"
+}

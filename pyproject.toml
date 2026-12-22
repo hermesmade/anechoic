@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "anechoic"
+version = "0.1.0"
+description = "A slop detector and sound-as-code renderer for game audio, built for coding agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jason Reganot" }]
+keywords = ["game-audio", "sfx", "linter", "procedural-audio", "sound-design", "mcp", "unreal-engine", "metasounds"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Topic :: Games/Entertainment",
+  "Topic :: Multimedia :: Sound/Audio :: Analysis",
+  "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2.0"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/hermesmade/anechoic"
+Issues = "https://github.com/hermesmade/anechoic/issues"
+
+[project.scripts]
+anechoic = "anechoic.cli:main"
+anechoic-mcp = "anechoic.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/anechoic"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+{
+  "name": "footstep_gravel",
+  "category": "footstep",
+  "seed": 21,
+  "variants": 4,
+  "layers": [
+    {"role": "transient", "type": "click", "params": {"freq": 1400, "decay_ms": 20, "tone": 0.1}},
+    {"role": "body", "type": "punch", "gain_db": -8, "params": {"freq": 90, "start_hz": 170, "decay_ms": 70}},
+    {"role": "tail", "type": "grains", "at_ms": 8, "gain_db": -8, "width": 0.3, "params": {"count": 40, "spread_ms": 130, "freq": 3800, "decay_ms": 9}}
+  ]
+}

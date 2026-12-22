@@ -1,0 +1,12 @@
+{
+  "name": "ice_burst",
+  "category": "elemental",
+  "seed": 9,
+  "variants": 4,
+  "layers": [
+    {"role": "transient", "type": "click", "params": {"freq": 5200, "decay_ms": 18}},
+    {"role": "body", "type": "modal", "gain_db": -5, "params": {"material": "crystal", "freq": 1400, "decay_ms": 700, "hardness": 0.9}},
+    {"role": "tail", "type": "noise", "at_ms": 10, "gain_db": -14, "width": 0.6, "params": {"low_hz": 1800, "high_hz": 9000, "attack_ms": 30, "decay_ms": 900}},
+    {"role": "tail", "type": "grains", "at_ms": 60, "gain_db": -10, "width": 0.6, "params": {"count": 45, "spread_ms": 700, "freq": 5000, "decay_ms": 30}}
+  ]
+}

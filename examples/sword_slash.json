@@ -1,0 +1,11 @@
+{
+  "name": "sword_slash",
+  "category": "slash",
+  "seed": 7,
+  "variants": 4,
+  "layers": [
+    {"role": "transient", "type": "click", "params": {"freq": 6500, "decay_ms": 16, "tone": 0.2}},
+    {"role": "body", "type": "whoosh", "gain_db": -2, "width": 0.3, "params": {"start_hz": 700, "peak_hz": 4800, "end_hz": 900, "duration_ms": 240, "peak_at": 0.3}},
+    {"role": "tail", "type": "modal", "at_ms": 12, "gain_db": -14, "params": {"material": "metal", "freq": 1850, "decay_ms": 420, "hardness": 0.8}}
+  ]
+}

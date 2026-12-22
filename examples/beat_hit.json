@@ -1,0 +1,11 @@
+{
+  "name": "beat_hit",
+  "category": "rhythm",
+  "seed": 5,
+  "variants": 4,
+  "layers": [
+    {"role": "transient", "type": "click", "params": {"freq": 3400, "decay_ms": 14}},
+    {"role": "body", "type": "punch", "gain_db": -4, "params": {"freq": 72, "start_hz": 300, "decay_ms": 150}},
+    {"role": "body", "type": "modal", "gain_db": -12, "params": {"material": "wood", "freq": 640, "decay_ms": 90}}
+  ]
+}

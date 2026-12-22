@@ -1,0 +1,12 @@
+{
+  "name": "heavy_impact",
+  "category": "impact",
+  "seed": 3,
+  "variants": 4,
+  "layers": [
+    {"role": "transient", "type": "click", "params": {"freq": 2400, "decay_ms": 22, "tone": 0.25}},
+    {"role": "body", "type": "punch", "gain_db": -2, "params": {"freq": 48, "start_hz": 260, "decay_ms": 320, "drive": 2.0}},
+    {"role": "body", "type": "modal", "gain_db": -10, "params": {"material": "stone", "freq": 310, "decay_ms": 180, "hardness": 0.5}},
+    {"role": "tail", "type": "grains", "at_ms": 40, "gain_db": -16, "width": 0.5, "params": {"count": 30, "spread_ms": 420, "freq": 2600}}
+  ]
+}

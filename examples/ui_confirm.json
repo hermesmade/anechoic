@@ -1,0 +1,10 @@
+{
+  "name": "ui_confirm",
+  "category": "ui",
+  "seed": 11,
+  "variants": 4,
+  "layers": [
+    {"role": "transient", "type": "click", "gain_db": -8, "params": {"freq": 4800, "decay_ms": 8, "tone": 0.7}},
+    {"role": "body", "type": "chime", "params": {"freq": 880, "intervals": [0, 7], "spacing_ms": 55, "decay_ms": 240, "brightness": 0.25}}
+  ]
+}
